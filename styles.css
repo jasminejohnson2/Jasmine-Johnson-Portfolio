@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(to bottom, #f4efff 0%, #b78cff 35%, #8a34ff 100%);
+  color: #ffffff;
+}
+
+/* Header */
+.site-header {
+  background: #ece7f8;
+  text-align: center;
+  padding: 26px 20px 14px;
+  border-top: 2px solid #1f1f1f;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.title-row h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #111111;
+}
+
+.flower {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.tagline {
+  margin-top: 4px;
+  font-family: "Playfair Display", serif;
+  font-size: 1.05rem;
+  color: #1f1f1f;
+}
+
+.main-nav {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 42px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  color: #1f1f1f;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero section */
+.hero-layout {
+  position: relative;
+  min-height: 540px;
+  padding: 30px;
+}
+
+.floating-label {
+  position: absolute;
+  text-decoration: none;
+  transition: transform 0.25s ease;
+}
+
+.floating-label:hover {
+  transform: scale(1.04);
+}
+
+.floating-label h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
+}
+
+.practice-label {
+  top: 55px;
+  left: 28px;
+}
+
+.labs-label {
+  top: 250px;
+  right: 65px;
+}
+
+.assignments-label {
+  bottom: 70px;
+  left: 38px;
+}
+
+/* Portfolio sections */
+.portfolio-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px 70px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 28px;
+  color: #ffffff;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.project-card h3 {
+  margin: 16px 0 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  color: #ffffff;
+}
+
+.project-card a {
+  display: inline-block;
+  text-decoration: none;
+  background: #ffffff;
+  color: #6b2fb3;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 10px;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.project-card a:hover {
+  background: #f3eaff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    gap: 18px;
+  }
+
+  .main-nav a {
+    font-size: 1.05rem;
+  }
+
+  .hero-layout {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 50px 24px 80px;
+  }
+
+  .floating-label {
+    position: static;
+  }
+
+  .floating-label h2 {
+    text-align: left;
+  }
+}
